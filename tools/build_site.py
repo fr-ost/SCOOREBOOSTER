@@ -10,6 +10,8 @@ from blog_posts_b import POSTS_B
 SITE = "https://scorex.uniquelabs.org"
 STORE = "https://chromewebstore.google.com/detail/pckgdccdipdllagmieedopalgdoheklo"
 MAIL = "contact@shahriarahmed.net"
+DEVELOPER = "Shahriar Ahmed"
+DEVELOPER_SITE = "https://www.shahriarahmed.net"
 OUT = os.path.join(os.path.dirname(__file__), "..", "website")
 DATE = "2026-11-14"
 DATE_TEXT = "November 14, 2026"
@@ -78,7 +80,7 @@ def page(path, title, desc, body, *, og_type="website", schema=(), keywords="", 
   </main>
   <footer class="foot">
     <div class="wrap foot-in">
-      <div><a class="logo" href="/">Score<span class="x">X</span></a><p>A product of Unique Labs. Developed by Shahriar Ahmed.</p></div>
+      <div><a class="logo" href="/">Score<span class="x">X</span></a><p>A product of Unique Labs. Developed by <a href="{DEVELOPER_SITE}" target="_blank" rel="noopener">{DEVELOPER}</a>.</p></div>
       <nav aria-label="Footer">
         <a href="/blog">Blog</a>
         <a href="/about">About</a>
